@@ -35,8 +35,10 @@
   },
   "name":"untitled deltarune fangame",
   "resources":[
+    {"id":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_collisionbox","path":"sprites/spr_collisionbox/spr_collisionbox.yy",},},
     {"id":{"name":"spr_playerwd","path":"sprites/spr_playerwd/spr_playerwd.yy",},},
     {"id":{"name":"spr_playerwl","path":"sprites/spr_playerwl/spr_playerwl.yy",},},
     {"id":{"name":"spr_playerwr","path":"sprites/spr_playerwr/spr_playerwr.yy",},},

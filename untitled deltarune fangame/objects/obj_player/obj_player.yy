@@ -38,6 +38,9 @@
     "name":"spr_playerwd",
     "path":"sprites/spr_playerwd/spr_playerwd.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_playerwd",
+    "path":"sprites/spr_playerwd/spr_playerwd.yy",
+  },
   "visible":true,
 }

@@ -14,6 +14,17 @@ if(keyboard_check(vk_shift) or keyboard_check(ord("X"))){
 xspd = (right_key - left_key) * move_spd
 yspd = (down_key - up_key) * move_spd
 
+//collisions
+
+if place_meeting(x + xspd, y, obj_collision){
+	xspd = 0
+}
+
+if place_meeting(x, y+yspd, obj_collision){
+	yspd = 0
+}
+	
+
 x += xspd
 y += yspd
 
