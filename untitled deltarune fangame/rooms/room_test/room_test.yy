@@ -1,16 +1,16 @@
 {
   "$GMRoom":"v1",
-  "%Name":"Room1",
+  "%Name":"room_test",
   "creationCodeFile":"",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_1BF3A7EA","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_6FF7108","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_777A2A2C","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_6ABC2D17","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_2DDCA470","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_1BF3A7EA","path":"rooms/room_test/room_test.yy",},
+    {"name":"inst_6FF7108","path":"rooms/room_test/room_test.yy",},
+    {"name":"inst_777A2A2C","path":"rooms/room_test/room_test.yy",},
+    {"name":"inst_6ABC2D17","path":"rooms/room_test/room_test.yy",},
+    {"name":"inst_2DDCA470","path":"rooms/room_test/room_test.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -25,7 +25,7 @@
       ],"layers":[],"name":"collisions","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"Room1",
+  "name":"room_test",
   "parent":{
     "name":"Rooms",
     "path":"folders/Rooms.yy",
